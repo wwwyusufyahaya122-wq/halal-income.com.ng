@@ -19,18 +19,24 @@
 {"@context":"https://schema.org","@type":"WebSite","name":"Halal Signals Bot","url":"https://halal-income.com.ng/","description":"Free beginner education on Gold (XAUUSD) signals, stop loss and risk management.","publisher":{"@type":"Person","name":"Yusuf Yahaya","url":"https://halal-income.com.ng/about.html"}}
 </script>
 <style>
-:root{--ink:#1d2a22;--green:#0a7a3a;--deep:#02180c;--gold:#d4af37;--paper:#f6faf6;--line:#d9e6dc;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+:root{--ink:#22271f;--green:#0a7a3a;--deep:#02180c;--gold:#d4af37;--paper:#fffaf0;--line:#e8dcc0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
 *,*::before,*::after{box-sizing:inherit}
-body{font-family:'Segoe UI',Arial,sans-serif;margin:0;color:var(--ink);line-height:1.75;background:var(--paper)}
+body{font-family:'Segoe UI',Arial,sans-serif;margin:0;color:var(--ink);line-height:1.75;
+background:
+radial-gradient(900px 400px at 10% 0%, #fff3c4 0%, transparent 60%),
+radial-gradient(800px 400px at 90% 10%, #d6f5e3 0%, transparent 55%),
+radial-gradient(700px 500px at 50% 100%, #ffe9a8 0%, transparent 60%),
+linear-gradient(180deg,#fffdf5 0%, #fdf6e3 35%, #eef7f0 70%, #fff8e1 100%);
+background-attachment:fixed}
 a{color:var(--green)}
-header{background:linear-gradient(135deg,#02180c,#0a7a3a);color:#fff;text-align:center;padding:44px 20px 34px;border-bottom:4px solid var(--gold)}
-.logo{font-size:32px;font-weight:800;color:#ffd700;letter-spacing:1px}
+header{background:linear-gradient(135deg,#02180c 0%,#0a7a3a 55%,#b9972e 100%);color:#fff;text-align:center;padding:44px 20px 34px;border-bottom:4px solid var(--gold);box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.logo{font-size:32px;font-weight:800;color:#ffd700;letter-spacing:1px;text-shadow:0 2px 10px rgba(0,0,0,.3)}
 header p{max-width:680px;margin:10px auto 0}
-nav{background:var(--deep);position:sticky;top:0;z-index:99;text-align:center;overflow-x:auto;white-space:nowrap}
+nav{background:#0d1f14;position:sticky;top:0;z-index:99;text-align:center;overflow-x:auto;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.15)}
 nav a{color:#fff;text-decoration:none;padding:14px 12px;display:inline-block;font-weight:600;font-size:15px}
 nav a:hover,nav a:focus-visible{background:#0c9e4a;color:#ffd700;outline:none}
 main{max-width:920px;margin:0 auto;padding:24px 16px 40px}
-section{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px;margin-top:20px}
+section{background:rgba(255,255,255,.92);backdrop-filter:blur(6px);border:1px solid #f0e2b6;border-radius:16px;padding:26px;margin-top:20px;box-shadow:0 8px 24px rgba(180,145,30,.10)}
 h1{font-size:30px;line-height:1.25;margin:0 0 10px}
 h2{color:var(--green);margin:0 0 12px;font-size:23px}
 h3{margin:0 0 6px;font-size:18px}
@@ -38,7 +44,7 @@ h3{margin:0 0 6px;font-size:18px}
 .warn{background:#fff3f0;border-left:5px solid #e53935;padding:14px 16px;border-radius:8px;margin:16px 0}
 .tip{background:#eaf7ef;border-left:5px solid #0c9e4a;padding:14px 16px;border-radius:8px;margin:16px 0}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:14px}
-.guide{border:1px solid var(--line);border-radius:10px;padding:18px;background:var(--paper)}
+.guide{border:1px solid #eadfb8;border-radius:12px;padding:18px;background:linear-gradient(180deg,#fffdf5,#fff6d8)}
 .guide a.t{font-weight:700;font-size:18px;text-decoration:none}
 .guide p{margin:6px 0 0;font-size:15px}
 .table-wrap{overflow-x:auto}
@@ -47,12 +53,12 @@ th{background:var(--green);color:#fff;padding:10px;text-align:left}
 td{padding:10px;border-bottom:1px solid #e6eee8}
 .btn{display:inline-block;background:var(--green);color:#fff;padding:12px 22px;border-radius:26px;text-decoration:none;font-weight:700;margin-top:8px}
 .btn:hover,.btn:focus-visible{background:#086a31}
-.vip{background:var(--deep);color:#fff;border:2px solid var(--gold)}
+.vip{background:linear-gradient(135deg,#02180c,#0a4a22 60%,#7a5f10);color:#fff;border:2px solid var(--gold)}
 .vip h2{color:#ffd700}
 .vip a{color:#ffd700}
-details{border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:10px 0;background:var(--paper)}
+details{border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:10px 0;background:#fffdf5}
 summary{font-weight:700;cursor:pointer}
-footer{background:var(--deep);color:#fff;text-align:center;padding:30px 20px;font-size:15px}
+footer{background:linear-gradient(180deg,#02180c,#0a2a18);color:#fff;text-align:center;padding:30px 20px;font-size:15px}
 footer a{color:#ffd700;margin:0 6px;text-decoration:none;font-weight:600;display:inline-block;padding:2px 0}
 footer .small{font-size:13px;color:#ccc;max-width:720px;margin:12px auto 0}
 @media(max-width:768px){h1{font-size:25px}section{padding:18px}}
@@ -142,8 +148,8 @@ footer .small{font-size:13px;color:#ccc;max-width:720px;margin:12px auto 0}
 </section>
 
 <section class="vip">
-<h2>Optional: Paid VIP Signals</h2>
-<p>Besides the free education, I offer paid Gold signals for ₦15,000 per month, each with Entry, Stop Loss, Take Profit and the RSI + MA reasoning. They are educational, not financial advice, and do not guarantee profit. You can lose money even when you follow a signal. Payments are generally non-refundable, so confirm details first.</p>
+<h2>Free VIP Signals</h2>
+<p>Besides the free education, I also share free Gold signals, each with Entry, Stop Loss, Take Profit and the RSI + MA reasoning. They are educational, not financial advice, and do not guarantee profit. You can lose money even when you follow a signal. Everything on this site is 100% free.</p>
 <p>Try the free bot to see an illustrative example: <a href="https://t.me/Halal_income_247_bot" target="_blank" rel="noopener">@Halal_income_247_bot</a>. Send /signal.</p>
 </section>
 
@@ -152,7 +158,7 @@ footer .small{font-size:13px;color:#ccc;max-width:720px;margin:12px auto 0}
 <details><summary>Are signals guaranteed to make profit?</summary><p>No. No signal can guarantee profit. You can win or lose, so learn risk management first.</p></details>
 <details><summary>How much should I risk per trade?</summary><p>Most educators suggest 1% to 2% of your account, always with a stop loss.</p></details>
 <details><summary>How long should I practise on demo?</summary><p>At least 2 to 4 weeks, or 20 trades with a journal. If you cannot explain your rule after that, practise more.</p></details>
-<details><summary>Is there a refund for VIP?</summary><p>Because signals are delivered instantly, VIP payments are generally non-refundable. Start with the free guides if you are unsure.</p></details>
+<details><summary>Is VIP free?</summary><p>Yes. All signals and guides on this site are 100% free. Start with the free guides if you are unsure.</p></details>
 </section>
 
 <section>
