@@ -1,270 +1,74 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/74af2bd491f3ee5bb0f1ea2a3974c871/script.js"></script>
-<!-- Google AdSense - Auto Ads ONLY -->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8808956216191989" crossorigin="anonymous"></script>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Halal Signals Bot - Gold (XAUUSD) Signals | Learn + VIP Signals by Yusuf Yahaya</title>
-<link rel="canonical" href="https://halal-income.com.ng/" />
-<meta name="description" content="Learn how Gold (XAUUSD) signals work with RSI + Moving Average, with a full worked example, risk maths, and backtest with wins and losses. By Yusuf Yahaya, Abuja.">
-<meta name="author" content="Yusuf Yahaya">
-<meta property="og:title" content="Halal Signals Bot - Learn Gold Signals + Get Daily VIP Signals">
-<meta property="og:description" content="Free education + Paid VIP Gold Signals with Entry, SL, TP and risk management. By Yusuf Yahaya.">
-<meta property="og:image" content="https://halal-income.com.ng/logo-halal-tech.webp">
-<meta property="og:url" content="https://halal-income.com.ng/">
-<meta property="og:type" content="website">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"Gold Signals Explained Simply: What RSI + Moving Average Really Mean","author":{"@type":"Person","name":"Yusuf Yahaya","url":"https://halal-income.com.ng/about.html"},"datePublished":"2026-12-06","dateModified":"2026-12-07","publisher":{"@type":"Organization","name":"Halal Signals Bot","url":"https://halal-income.com.ng/"},"description":"Learn how Gold signals work, with RSI + MA rule, risk maths, backtest and scam checklist."}
-</script>
-<style>
-*{box-sizing:border-box}
-body{font-family:'Segoe UI',Arial,sans-serif;margin:0;color:#222;line-height:1.9;background:linear-gradient(180deg,#04120a 0%,#0a2a1a 18%,#0f4d2a 38%,#eef7f0 38%,#fff8dc 100%)}
-header{background:linear-gradient(135deg,#02180c,#0a7a3a,#d4af37);color:#fff;text-align:center;padding:42px 20px 30px;border-bottom:4px solid #ffd700}
-.logo{font-size:34px;font-weight:900;color:#ffd700;letter-spacing:1px;text-shadow:0 2px 8px rgba(0,0,0,.4)}
-header p{max-width:700px;margin:8px auto}
-.badge{display:inline-block;background:#ffd700;color:#000;font-weight:900;padding:6px 14px;border-radius:20px;font-size:13px;margin-top:8px}
-nav{background:#02180c;padding:0;text-align:center;position:sticky;top:0;z-index:99;box-shadow:0 4px 12px rgba(0,0,0,.3);overflow-x:auto;white-space:nowrap}
-nav a{color:#fff;text-decoration:none;margin:0 2px;padding:14px 10px;display:inline-block;font-weight:bold;font-size:14px}
-nav a:hover{background:#0c9e4a;color:#ffd700;border-radius:6px}
-nav a.gold{color:#ffd700}
-.container{max-width:1000px;margin:0 auto;padding:0 16px 30px}
-.hero{background:#fff;border-radius:16px;padding:28px;box-shadow:0 8px 24px rgba(0,0,0,.15);margin-top:-10px}
-.section{background:#fff;border-radius:16px;padding:28px;margin-top:20px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
-.section-green{background:linear-gradient(135deg,#e8f8f0,#d1f0dc);border:1px solid #0c9e4a}
-.section-gold{background:linear-gradient(135deg,#fffbe6,#fff3b0);border:1px solid #ffd700}
-.section-dark{background:#0a2a1a;color:#fff}
-.section-dark h2{color:#ffd700;border-color:#ffd700}
-h1{font-size:32px;line-height:1.25;margin:6px 0}
-h2{border-bottom:3px solid #0c9e4a;padding-bottom:8px;color:#0a7a3a;margin-top:0}
-h3{color:#0a7a3a}
-.card{border:1px solid #ddd;border-radius:12px;padding:20px;margin:16px 0;background:#f9fffb}
-.meta{font-size:13px;color:#666}
-.btn-gold{background:linear-gradient(135deg,#d4af37,#b8860b);color:#fff;padding:14px 26px;text-decoration:none;border-radius:30px;display:inline-block;font-weight:900;margin-top:10px;box-shadow:0 4px 12px rgba(0,0,0,.2)}
-.btn-green{background:#0c9e4a;color:#fff;padding:14px 26px;text-decoration:none;border-radius:30px;display:inline-block;font-weight:900;margin-top:10px}
-.tip{background:#e8f8f0;border-left:5px solid #0c9e4a;padding:16px;margin:16px 0;border-radius:8px}
-.warn{background:#fff0f0;border-left:5px solid #e53935;padding:16px;margin:16px 0;border-radius:8px}
-.faq{background:#f7f9f7;border:1px solid #ddd;padding:18px;border-radius:10px;margin:12px 0}
-.signal-box{background:linear-gradient(135deg,#fffbe6,#fff3b0);border:2px solid #ffd700;border-radius:14px;padding:22px;margin:20px 0}
-.vip-box{background:linear-gradient(135deg,#02180c,#0a2a1a);color:#fff;border:2px solid #ffd700;border-radius:14px;padding:24px;margin:20px 0}
-.vip-box h2{color:#ffd700;border:none;margin-top:0}
-.author-box{background:linear-gradient(135deg,#e8f8f0,#fffbe6);border:1px solid #0c9e4a;border-radius:12px;padding:20px;margin:20px 0;display:flex;gap:16px}
-.table-wrap{overflow-x:auto}
-table{width:100%;border-collapse:collapse;margin:16px 0;background:#fff;border-radius:8px;overflow:hidden}
-th{background:#0c9e4a;color:#fff;padding:12px;text-align:left}
-td{padding:12px;border-bottom:1px solid #eee}
-.toc{background:#f0f7f2;padding:18px;border-radius:12px;border:1px dashed #0c9e4a}
-.toc a{color:#0c5c2e;text-decoration:none;display:block;padding:4px 0;font-weight:600}
-footer{background:#02180c;color:#fff;text-align:center;padding:34px 20px;margin-top:10px}
-footer a{color:#ffd700;margin:0 8px;text-decoration:none;font-weight:600}
-@media(max-width:768px){.container{padding:0 10px 20px}.hero,.section{padding:18px}h1{font-size:26px}.author-box{flex-direction:column}nav a{font-size:13px;padding:12px 7px}}
-</style>
-</head>
-<body>
-<header>
-<div class="logo">HALAL SIGNALS BOT</div>
-<p>Learn How Gold Signals Work — And Get Daily VIP Signals With Entry, SL & TP</p>
-<p style="font-size:14px;">By Yusuf Yahaya, Abuja | Education + Paid Signals — No Guaranteed Profit</p>
-<div class="badge">⭐ FREE EDUCATION + VIP SIGNALS ⭐</div>
-</header>
+HALAL SIGNALS BOT
+Free beginner education on Gold (XAUUSD) signals, stop loss and risk management.
+By Yusuf Yahaya, Abuja. Education only, no guaranteed profit.
+Home Free Guides The Rule About Contact Disclaimer Privacy
+Learn How Gold Signals Work Before You Risk Any Money
+Written by Yusuf Yahaya | Last updated December 8, 2026 | Level: Beginner
+Many beginners in Nigeria lose money in Gold trading because they follow signals they do not understand. Someone sends "BUY XAUUSD NOW @ 2640, TP 2650" and they enter without knowing why, where to exit if it goes wrong, or how much they are risking.
+This site teaches you to read a signal yourself: what Entry, Stop Loss and Take Profit mean, how to size a trade, and how to spot scams. Start with the free guides below.
+Risk warning: Trading Gold (XAUUSD) and Forex is high-risk and you can lose all the money you deposit. Nothing here is financial advice or a promise of profit. Never trade with school fees, rent, or money you cannot afford to lose. Read our Disclaimer.
+Free Beginner Guides
 
-<nav>
-<a href="index.html">🏠 Home</a>
-<a href="#how-it-works">How It Works</a>
-<a href="#vip">💎 VIP</a>
-<a href="#example">Example</a>
-<a href="#backtest">Backtest</a>
-<a href="#risk">Risk</a>
-<a href="what-is-gold-signal.html" class="gold">📖 What Is Gold Signal?</a>
-<a href="how-to-use-stop-loss.html" class="gold">🛡️ Stop Loss Guide</a>
-<a href="why-beginners-lose-money.html" class="gold">⚠️ Why Beginners Lose</a>
-<a href="about.html">About</a>
-<a href="contact.html">Contact</a>
-<a href="disclaimer.html">Disclaimer</a>
-<a href="privacy-policy.html">Privacy</a>
-</nav>
+What Is A Gold Signal?
+Entry, Stop Loss and Take Profit explained with a real example.
+How To Use Stop Loss Correctly
+Where to place your stop loss so one bad trade does not wipe your account.
+Why Beginners Lose Money
+The common traps in Gold trading and how to avoid them.
+The Basic Rule We Teach: RSI + Moving Average
+XAUUSD is the price of one ounce of Gold in US Dollars. If price is 2640.12, one ounce costs $2,640.12. Gold can move $5 to $20 in an hour, so you need a plan before you click BUY or SELL.
+RSI (14) measures how fast price has moved recently, on a scale of 0 to 100. A high RSI does not mean price must fall, because in a strong trend RSI can stay high for hours. That is why we never use RSI alone. Moving Average (20) is the average of the last 20 candles on the 1H chart. Price above it suggests an up-trend, price below it suggests a down-trend.
 
-<div class="container">
-<div class="hero">
-<h1>Gold Signals Explained Simply: What RSI + Moving Average Really Mean</h1>
-<p class="meta"><b>Last Updated:</b> December 7, 2026 | <b>Written by:</b> <a href="about.html">Yusuf Yahaya</a> | <b>Reading Time:</b> 18 mins | <b>Level:</b> Beginner | <b>Tested on:</b> Demo, XAUUSD 1H</p>
-<div class="author-box"><div style="font-size:48px;">👨🏾‍💻</div><div><b>About the Author — Yusuf Yahaya</b><br>I am a trader and financial education writer based in Abuja, Nigeria. I run <b>Halal Signals Bot</b> — my main business is providing <b>paid Gold (XAUUSD) signals</b> with Entry, Stop Loss and Take Profit, plus free education so beginners understand WHY a signal was given. I started by losing money following signals I did not understand. I then spent months testing one simple rule on demo, writing every trade in a journal, and learning to accept losses. This guide is that rule, with my real testing process. I am not a licensed financial advisor. <a href="about.html">Read my full story →</a></div></div>
-<div class="warn"><b>⚠️ Important Disclosure — Read First:</b> Trading Gold (XAUUSD) and Forex is high-risk. You can lose all the money you deposit. Halal Signals Bot sells <b>educational signals</b> — they are NOT financial advice and NOT a promise of profit. Never trade with school fees, rent, or money you cannot afford to lose. See our full <a href="disclaimer.html">Disclaimer</a>.</div>
-<div class="toc"><b>📑 In This Guide:</b>
-<a href="#how-it-works">1. What Is XAUUSD? Full Explanation</a>
-<a href="#indicators">2. RSI + Moving Average Explained With Examples</a>
-<a href="#vip">3. VIP Signals — What You Pay For</a>
-<a href="#example">4. The Halal Signals Bot Rule + Full Worked Example ($100 Account)</a>
-<a href="#my-test">5. How I Tested This Rule On Demo (My Process)</a>
-<a href="#backtest">6. Illustrative Backtest: 10 Trades (Wins AND Losses)</a>
-<a href="#risk">7. Risk Management — With Real Maths</a>
-<a href="#scams">8. How To Avoid Signal Scams</a>
-<a href="#halal">9. Is Gold Trading Halal?</a>
-<a href="what-is-gold-signal.html">10. 📖 What Is A Gold Signal? Beginner Guide</a>
-<a href="how-to-use-stop-loss.html">11. 🛡️ How To Use Stop Loss Correctly</a>
-<a href="why-beginners-lose-money.html">12. ⚠️ Why Beginners Lose Money</a>
-</div>
-<p>Many beginners in Nigeria lose money in Gold trading not because Gold is evil, but because they follow signals they don't understand. Somebody sends <i>"BUY XAUUSD NOW @ 2640, TP 2650"</i> and they enter without knowing why, where to exit if it goes wrong, or how much they are risking.</p>
-<p>Halal Signals Bot was built to fix that. We teach you <b>one simple, testable rule</b>, and for members who want it, we also send <b>daily VIP signals</b> based on that same rule — with full Entry, SL, TP and risk note.</p>
-<p><b>What makes this guide different:</b> I will not only tell you the rule. I will show you how I tested it, what a real trade looks like on a $100 account with 1% risk, how much you lose when you are wrong, and why WAIT is often the best signal. If after reading this you still cannot explain the rule to a friend, do not trade real money yet.</p>
-</div>
+Signal
+Rule
+Example
+BUY
+RSI below 35 AND price above MA (20)
+RSI 32, price 2642, MA 2638
+SELL
+RSI above 65 AND price below MA (20)
+RSI 68, price 2630, MA 2635
+WAIT
+No condition met
+RSI 52, price 2640, MA 2638
 
-<div class="signal-box">
-<h2 style="margin-top:0;border:none;">🤖 Try The Free Bot</h2>
-<p>Our free Telegram bot shows a live <b>illustrative example</b> of this rule on the 1H chart. Send <b>/signal</b> to see Price, RSI, Moving Average, and example TP/SL for learning.</p>
-<a href="https://t.me/Halal_income_247_bot" class="btn-gold" target="_blank" rel="noopener">Open Free Bot @Halal_income_247_bot →</a>
-<p style="font-size:13px;">Free bot is for education only. Our ONLY official bot is <b>@Halal_income_247_bot</b>. Beware of fake accounts.</p>
-</div>
-
-<div class="vip-box" id="vip">
-<h2>💎 VIP Signals — My Main Service</h2>
-<p><b>What you get when you join VIP:</b></p>
-<ul>
-<li>✅ Daily Gold (XAUUSD) Signals — 1 to 3 signals per day, only when rule is met</li>
-<li>✅ Every signal: <b>Entry Price, Stop Loss (SL), Take Profit (TP), and Risk Note</b></li>
-<li>✅ Explanation of WHY — RSI + MA reading for each signal</li>
-<li>✅ Weekly review — we show wins AND losses</li>
-<li>✅ Risk management guide — how to risk 1% to 2% per trade</li>
-<li>❌ NO guaranteed profit. NO "double your money". NO signals without SL.</li>
-</ul>
-<p><b>VIP Price:</b> ₦15,000 / month</p>
-<p><b>How to join:</b> Message me on Telegram <b>@Halal_income_247_bot</b> and say "I want VIP". I will confirm price and payment method before you pay. No payment via DM from fake accounts.</p>
-<a href="https://t.me/Halal_income_247_bot" class="btn-gold" target="_blank" rel="noopener">Join VIP @Halal_income_247_bot →</a>
-<p style="font-size:13px;color:#ddd;">VIP is a paid educational signals service. Past results do not guarantee future results. You can lose money even when you follow signals.</p>
-</div>
-
-<div class="section section-green">
-<h2 id="how-it-works">1. What Is XAUUSD? Full Explanation</h2>
-<p>XAUUSD is the price of <b>1 ounce of Gold</b> in US Dollars. If price is <b>2640.12</b>, it means 1 ounce of Gold = $2,640.12.</p>
-<p>Gold moves fast. In one hour it can move $5, $10, or $20. That is why a small move can make a big profit — or a big loss — if you use large lot size or no stop loss. For example, if you trade 0.01 lot (micro lot), every $1 move in Gold is about $1 profit or loss. If you trade 0.10 lot, every $1 move is about $10. Beginners often jump to 0.10 or 0.50 lot because they want fast profit, then one bad trade wipes the account.</p>
-<p>Gold also reacts sharply to news: US inflation data, interest rate decisions, and wars or dollar strength. That is why even a good rule can lose on news days. A good trader knows when to WAIT. In my testing, the biggest losses came not from the rule being wrong, but from trading during high-impact news when price jumped past my stop loss.</p>
-<p><b>Key lesson:</b> Do not trade XAUUSD like you trade Naira/USD on a betting app. Gold needs a plan for Entry, SL, TP, and lot size before you click BUY or SELL. If you cannot write those four things down, do not enter.</p>
-</div>
-
-<div class="section">
-<h2 id="indicators">2. The Two Indicators We Use — RSI + Moving Average</h2>
-<h3>A) RSI (14) — Momentum</h3>
-<p>RSI goes from 0 to 100. It measures how fast price has moved up or down recently. Think of it like checking if a car has been speeding for a long time. If RSI is very high, price has risen fast. If RSI is very low, price has fallen fast.</p>
-<p>Many beginners misuse RSI: they see RSI above 70 and immediately SELL, or RSI below 30 and immediately BUY. That alone fails, because in a strong trend, RSI can stay above 70 for many hours while price keeps rising. That is why we do NOT use RSI alone. We combine it with the trend filter below.</p>
-<div class="table-wrap"><table><tr><th>RSI Reading</th><th>What Traders Call It</th><th>What It Does NOT Mean</th></tr>
-<tr><td>Above 70</td><td>Overbought — price has risen fast</td><td>It will fall immediately</td></tr>
-<tr><td>Below 30</td><td>Oversold — price has fallen fast</td><td>It will rise immediately</td></tr>
-<tr><td>30 to 70</td><td>Neutral / Normal</td><td>No clear edge</td></tr></table></div>
-<h3>B) Moving Average (20) — Trend Filter</h3>
-<p>Moving Average (MA) is the average price of the last 20 candles on the 1H chart. If current price is <b>above</b> MA, short-term trend is up. If price is <b>below</b> MA, trend is down. MA helps you avoid buying when trend is down, or selling when trend is up.</p>
-<p>Example: Price 2642, MA 2638 = price is above MA, so short-term bias is up. Price 2630, MA 2635 = price is below MA, bias is down. Simple, but powerful when combined with RSI. In my journal, trades where price and RSI agreed performed better than trades where I ignored MA.</p>
-</div>
-
-<div class="section section-gold">
-<h2 id="example">3. The Halal Signals Bot Rule — How A Signal Is Formed</h2>
-<div class="table-wrap"><table><tr><th>Signal</th><th>Rule</th><th>Example</th></tr>
-<tr><td>🟢 BUY</td><td>RSI below 35 AND Price above MA (20)</td><td>RSI 32, Price 2642, MA 2638</td></tr>
-<tr><td>🔴 SELL</td><td>RSI above 65 AND Price below MA (20)</td><td>RSI 68, Price 2630, MA 2635</td></tr>
-<tr><td>🟡 WAIT</td><td>No condition met</td><td>RSI 52, Price 2640, MA 2638</td></tr></table></div>
-<div class="card">
-<h3>📋 Step-by-Step: How To Read One Signal Yourself</h3>
-<p><b>Step 1:</b> Open XAUUSD 1H chart. Add RSI (14) and MA (20).<br>
-<b>Step 2:</b> Check Price vs MA. Is price above or below?<br>
-<b>Step 3:</b> Check RSI. Is it below 35, above 65, or in the middle?<br>
-<b>Step 4:</b> Apply rule. If no condition meets, answer is WAIT.<br>
-<b>Step 5:</b> Before you think of trading, write down: Entry, SL, TP, and Risk (1%). If you cannot write SL, don't trade.</p>
-<p><b>Illustrative Example (Not a real trade):</b> Price 2640.12, RSI 52.1, MA 2638.00 = WAIT / NO TRADE. Lesson: WAIT is also a result.</p>
-</div>
-<div class="tip"><b>Why we show TP and SL:</b> A signal without TP and SL is incomplete. TP is where you would take profit if price moves in your favour. SL is where you exit if you are wrong. VIP signals always include both.</div>
-<h3>Full Worked Example — $100 Account, 1% Risk</h3>
-<p>Account: $100. Risk: 1% = $1 per trade. Signal: BUY at 2640. Stop Loss at 2635 ( $5 away ). Take Profit at 2650 ( $10 away ). Risk-Reward = 1:2.</p>
-<p>To risk only $1 when SL is $5 away, you must use a very small lot: 0.01 lot or less, depending on your broker. If price hits SL, you lose about $1, not $20. If price hits TP, you make about $2. This maths is boring, but it is what keeps you alive long enough to learn. Most beginners lose because they risk $10-$20 per trade on a $100 account, so 5 losses wipe them out.</p>
-<p><b>Checklist before you enter:</b> (1) Is rule met? (2) Is there news in next 1 hour? (3) Is my SL written? (4) Is my lot size small enough to risk 1%? If any answer is NO, WAIT.</p>
-</div>
-
-<div class="section">
-<h2 id="my-test">4. How I Tested This Rule On Demo (My Process)</h2>
-<p>I did not invent this rule from theory alone. I tested it like this for 4 weeks on demo before I taught it:</p>
-<ul>
-<li><b>Week 1:</b> Only watched chart, no trades. Wrote down what rule would have said each day.</li>
-<li><b>Week 2-3:</b> Traded demo with 1% risk, wrote Entry, SL, TP, RSI, MA, and result for every trade.</li>
-<li><b>Week 4:</b> Reviewed journal. I found that SELL signals during US news often failed, and BUY signals when price was far below MA also failed. So I added a rule: No trade 30 minutes before/after high-impact US news.</li>
-<li><b>Ongoing:</b> I still show losses in weekly review. A strategy that only shows wins is not honest.</li>
-</ul>
-<p>If you want to copy this, open a demo account, trade only this rule for 20 trades, and review. Do not change the rule after 2 losses. Change it only after 20 trades with data.</p>
-</div>
-
-<div class="section">
-<h2 id="backtest">5. Illustrative Backtest: 10 Trades — Wins AND Losses</h2>
-<p>Any honest strategy must show losses. Below is an <b>illustrative example</b> of how this rule could behave over 10 trades on demo. This is not a promise of future results.</p>
-<div class="table-wrap"><table><tr><th>#</th><th>Signal</th><th>Result</th><th>Lesson</th></tr>
-<tr><td>1</td><td>BUY</td><td>Win +$8</td><td>Followed rule + SL</td></tr>
-<tr><td>2</td><td>WAIT</td><td>No trade</td><td>No edge, saved capital</td></tr>
-<tr><td>3</td><td>SELL</td><td>Loss -$6</td><td>News spike, SL saved account</td></tr>
-<tr><td>4</td><td>BUY</td><td>Loss -$6</td><td>RSI fake signal in trend</td></tr>
-<tr><td>5</td><td>WAIT</td><td>No trade</td><td>RSI neutral</td></tr>
-<tr><td>6</td><td>SELL</td><td>Win +$10</td><td>Trend + RSI aligned</td></tr>
-<tr><td>7</td><td>BUY</td><td>Win +$7</td><td>Patience paid</td></tr>
-<tr><td>8</td><td>SELL</td><td>Loss -$6</td><td>Normal loss, part of trading</td></tr>
-<tr><td>9</td><td>WAIT</td><td>No trade</td><td>Did not force trade</td></tr>
-<tr><td>10</td><td>BUY</td><td>Win +$9</td><td>Risk 1% only</td></tr></table></div>
-<p><b>Total illustrative:</b> 4 wins, 3 losses, 3 no-trades. Net +$16 on demo, before spread/fees.</p>
-</div>
-
-<div class="section section-green">
-<h2 id="risk">6. Risk Management — The Part Most Signal Groups Hide</h2>
-<ul>
-<li><b>Risk only 1% to 2% per trade.</b> If your account is $100, risk $1 to $2 per trade. If your account is ₦150,000, risk ₦1,500 to ₦3,000 per trade.</li>
-<li><b>Always use Stop Loss.</b> No SL = one bad trade can wipe your account.</li>
-<li><b>Don't increase lot size after a loss.</b> That is revenge trading. After a loss, take a break, review journal, do not trade again same hour.</li>
-<li><b>Use a demo account first.</b> Practice for at least 2-4 weeks on demo before real money.</li>
-<li><b>Keep a journal.</b> Write why you entered, where was SL/TP, and what happened. After 20 trades, your journal will teach you more than any signal group.</li>
-<li><b>Max 2 trades per day.</b> Over-trading is how beginners lose. If you lose 2 in a day, stop for the day.</li>
-</ul>
-</div>
-
-<div class="section">
-<h2 id="scams">7. How To Avoid Signal Scams In Nigeria</h2>
-<div class="card"><h3>Red Flags 🚩</h3>
-<p>1. <b>Fake screenshots:</b> Only profit screenshots, no losses, no dates.<br>
-2. <b>Pressure:</b> "Only 2 slots left, pay now or you will miss."<br>
-3. <b>No SL:</b> They give entry and TP, but no stop loss.<br>
-4. <b>Guaranteed profit:</b> Anyone who guarantees profit is lying.<br>
-5. <b>Fake accounts:</b> Anyone pretending to be @Halal_income_247_bot is fake. We have only ONE bot.</p>
-<p><b>Safe rule:</b> If you cannot understand why a signal was given, don't trade it. Ask for the rule, the SL, and the risk. Our VIP always shows the rule.</p></div>
-</div>
-
-<div class="section section-dark">
-<h2 id="halal">8. Is Gold Trading Halal?</h2>
-<p style="color:#fff;">This is a personal religious question and scholars differ. Many scholars advise to avoid <b style="color:#ffd700;">interest (riba)</b>, excessive leverage, and gambling-like speculation where you trade without knowledge or risk control.</p>
-<p style="color:#ddd;">Halal Signals Bot does not give a fatwa. We provide education and signals so you can make informed decisions and discuss with a trusted scholar. If you are unsure, start with education only, avoid leverage and interest-based accounts, and speak to a scholar you trust before using real money.</p>
-</div>
-
-<div class="section">
-<h2>❓ Frequently Asked Questions</h2>
-<div class="faq"><h3>Do you sell signals?</h3><p><b>Yes.</b> Selling VIP Gold signals is my main business. Free bot is for education. VIP is paid and comes with Entry, SL, TP and explanation.</p></div>
-<div class="faq"><h3>What is your official Telegram bot?</h3><p>Our ONLY official bot is <b>@Halal_income_247_bot</b> — https://t.me/Halal_income_247_bot. Any other account claiming to be us is fake. Do not pay any other account.</p></div>
-<div class="faq"><h3>Are VIP signals guaranteed to make profit?</h3><p>No. No signal can guarantee profit. VIP signals are educational signals based on RSI + MA rule. You can win or lose. Learn risk first.</p></div>
-<div class="faq"><h3>What is XAUUSD?</h3><p>XAUUSD is Gold priced in US Dollars. 2640 means 1 ounce = $2640.</p></div>
-<div class="faq"><h3>How much should I risk per trade?</h3><p>Most educators suggest 1% to 2% of your account per trade, with a stop loss always.</p></div>
-<div class="faq"><h3>How much is VIP?</h3><p>VIP is ₦15,000 / month. Message @Halal_income_247_bot on Telegram to confirm price before you pay.</p></div>
-<div class="faq"><h3>Is there a refund?</h3><p>Because signals are delivered instantly and used immediately, VIP payments are generally non-refundable. Please read our Terms and Disclaimer before you pay, and start with the free education first if you are not sure.</p></div>
-<div class="faq"><h3>Is Gold trading halal?</h3><p>Scholars differ. Avoid interest and gambling-like speculation. Speak to a trusted scholar for personal guidance.</p></div>
-<div class="faq"><h3>How long should I practice on demo?</h3><p>At least 2-4 weeks, or 20 trades with a journal, whichever comes first. If you cannot explain your rule after that, practice more.</p></div>
-</div>
-
-<div class="section section-gold">
-<h2>📚 Learn More - Free Guides</h2>
-<p><b>1. 📖</b> <a href="what-is-gold-signal.html">What Is A Gold Signal? Beginner Guide</a> — Learn Entry, SL, TP with real example.<br>
-<b>2. 🛡️</b> <a href="how-to-use-stop-loss.html">How To Use Stop Loss Correctly</a> — Where to place SL so you don't blow account.<br>
-<b>3. ⚠️</b> <a href="why-beginners-lose-money.html">Why Beginners Lose Money In Gold Trading</a> — 5 traps to avoid.</p>
-<a href="what-is-gold-signal.html" class="btn-green">Start Learning Free →</a>
-</div>
-
-<p style="font-size:13px;color:#333;background:#fff;padding:14px;border-radius:10px;"><b>Sources & Method:</b> This guide is based on public knowledge of RSI (Wilder, 1978) and Moving Average, plus my own demo testing notes over 4 weeks. Original writing by Yusuf Yahaya for halal-income.com.ng. Last reviewed December 7, 2026. This article is for education only. It is not financial advice.</p>
-<p style="background:#fff;padding:14px;border-radius:10px;"><b>Was this helpful?</b> Share it with one beginner who is about to pay for VIP signals. | <a href="contact.html">Contact Yusuf →</a> | <a href="about.html">About Halal Signals Bot →</a></p>
-
-</div>
-<footer>
-<p>© 2026 Halal Signals Bot - Yusuf Yahaya, Abuja</p>
-<p><a href="index.html">Home</a> | <a href="what-is-gold-signal.html">Gold Signal</a> | <a href="how-to-use-stop-loss.html">Stop Loss</a> | <a href="why-beginners-lose-money.html">Why Beginners Lose</a> | <a href="about.html">About</a> | <a href="contact.html">Contact</a> | <a href="disclaimer.html">Disclaimer</a> | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms</a> | <a href="sitemap.xml">Sitemap</a></p>
-<p style="font-size:13px;color:#ccc;">Halal Signals Bot sells educational VIP signals via @Halal_income_247_bot. Trading is risky. Signals are educational examples only, not financial advice. No guaranteed profit.</p>
-</footer>
-</body>
-</html>
+WAIT is also a result. Not trading protects your capital when there is no clear setup.
+Worked Example: Sizing A Trade
+Account: $500. Risk 1% = $5. Signal: BUY at 2640, Stop Loss at 2635 (5away),TakeProfitat2650(10 away), a 1:2 risk-reward.
+On most brokers, 0.01 lot of Gold moves about $1 for every $1 change in price. So a $5 stop loss at 0.01 lot risks about $5, which is 1% of $500. Hitting your stop loses about $5; hitting your target makes about $10.
+Small accounts: On a $100 account, the same $5 stop at 0.01 lot would risk $5, which is 5%, not 1%. Most brokers do not allow lots smaller than 0.01, so a tiny account cannot properly follow a 1% rule on Gold. Practise on a demo account first and check your own broker's lot size and pip value.
+Checklist before any trade: Is the rule met? Is there high-impact news in the next hour? Is my stop loss written down? Is my lot size small enough to risk only 1% to 2%? If any answer is no, WAIT.
+Risk Management Basics
+Risk only 1% to 2% per trade.
+Always use a stop loss. One trade without one can wipe your account.
+Do not increase lot size after a loss. That is revenge trading.
+Use a demo account first for at least 2 to 4 weeks, or 20 journaled trades.
+Keep a journal of why you entered, your stop, target and the result.
+Limit yourself to 2 trades a day. If you lose both, stop for the day.
+How To Avoid Signal Scams In Nigeria
+Only profit screenshots: no losses, no dates.
+Pressure: "Only 2 slots left, pay now."
+No stop loss: entry and target only.
+Guaranteed profit: anyone who guarantees profit is lying.
+Fake accounts: our only official Telegram bot is @Halal_income_247_bot.
+If you cannot understand why a signal was given, do not trade it.
+Is Gold Trading Halal?
+This is a personal religious question and scholars differ. Many advise avoiding interest (riba), excessive leverage and gambling-like speculation. We do not give a fatwa. Speak to a scholar you trust before using real money.
+Optional: Paid VIP Signals
+Besides the free education, I offer paid Gold signals for ₦15,000 per month, each with Entry, Stop Loss, Take Profit and the RSI + MA reasoning. They are educational, not financial advice, and do not guarantee profit. You can lose money even when you follow a signal. Payments are generally non-refundable, so confirm details first.
+Try the free bot to see an illustrative example: @Halal_income_247_bot. Send /signal.
+Frequently Asked Questions
+Are signals guaranteed to make profit?
+No. No signal can guarantee profit. You can win or lose, so learn risk management first.
+How much should I risk per trade?
+Most educators suggest 1% to 2% of your account, always with a stop loss.
+How long should I practise on demo?
+At least 2 to 4 weeks, or 20 trades with a journal. If you cannot explain your rule after that, practise more.
+Is there a refund for VIP?
+Because signals are delivered instantly, VIP payments are generally non-refundable. Start with the free guides if you are unsure.
+About This Site
+I am Yusuf Yahaya, a trader and financial education writer in Abuja, Nigeria. I started by losing money on signals I did not understand, then tested one simple rule on demo and kept a journal. I am not a licensed financial advisor. Read my full story or contact me.
+This content is for education only. RSI is based on the work of J. Welles Wilder (1978).
+© 2026 Halal Signals Bot, Yusuf Yahaya, Abuja
+Home Gold Signal Stop Loss Why Beginners Lose About Contact Disclaimer Privacy Policy Terms Sitemap
+Trading is risky. Signals and examples are educational only, not financial advice. No guaranteed profit.
