@@ -1,4 +1,7 @@
-    User-agent: *
-    Allow: /
-    
-    Sitemap: https://halal-income.com.ng/sitemap.xml
+User-agent: *
+Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /
+
+Sitemap: https://halal-income.com.ng/sitemap.xml
