@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Halal Shopping Assistant | Find Products & Deals</title>
+<meta name="description" content="Search phones, earbuds, laptops, home items and more. Sponsored shopping links.">
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f6faf6;color:#1d2a22;line-height:1.7}
+header{background:linear-gradient(135deg,#02180c,#0a7a3a);color:#fff;text-align:center;padding:40px 20px}
+header h1{color:#ffd700;margin:0}
+main{max-width:900px;margin:0 auto;padding:20px}
+section{background:#fff;border:1px solid #d9e6dc;border-radius:12px;padding:24px;margin-top:20px}
+form{display:flex;gap:8px;flex-wrap:wrap}
+input{flex:1;min-width:220px;padding:14px;font-size:16px;border:1px solid #ccc;border-radius:8px}
+button{padding:14px 22px;background:#0a7a3a;color:#fff;border:0;border-radius:8px;font-weight:bold}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.card{border:1px solid #d9e6dc;border-radius:10px;padding:18px;background:#f6faf6}
+.card a{font-weight:bold;color:#0a7a3a;text-decoration:none;font-size:18px}
+.small{font-size:13px;color:#666}
+footer{background:#02180c;color:#fff;text-align:center;padding:24px}
+footer a{color:#ffd700}
+</style>
+</head>
+<body>
+<header>
+<h1>Halal Shopping Assistant</h1>
+<p>Find products and deals. Search what you want to buy.</p>
+</header>
+
+<main>
+<section>
+<h2>Search Products</h2>
+<form id="searchForm">
+<input id="q" placeholder="Example: wireless earbuds under 50 dollars" required>
+<button type="submit">Search Deals</button>
+</form>
+<p class="small">Sponsored links: we may earn commission if you buy, at no extra cost to you. Prices and availability can change on the seller site.</p>
+</section>
+
+<section>
+<h2>Popular Categories</h2>
+<div class="grid">
+<div class="card"><a href="#" data-q="budget smartphone under 200 dollars">📱 Phones</a><p>Budget and popular smartphones.</p></div>
+<div class="card"><a href="#" data-q="wireless earbuds under 50 dollars">🎧 Earbuds & Audio</a><p>Earbuds, headphones and speakers.</p></div>
+<div class="card"><a href="#" data-q="laptop for students under 500 dollars">💻 Laptops</a><p>Laptops for school and work.</p></div>
+<div class="card"><a href="#" data-q="smart watch fitness tracker">⌚ Smart Watches</a><p>Fitness and smart watches.</p></div>
+<div class="card"><a href="#" data-q="kitchen blender home appliance">🏠 Home & Kitchen</a><p>Blenders and home items.</p></div>
+<div class="card"><a href="#" data-q="men sneakers running shoes">👟 Fashion & Shoes</a><p>Sneakers, clothes and accessories.</p></div>
+</div>
+</section>
+
+<section>
+<h2>How It Works</h2>
+<p>1. Type what you want to buy.<br>
+2. We show matching product offers.<br>
+3. You buy on the seller's website, not here. We do not collect payment or deliver items.</p>
+<p>Always check price, delivery to Nigeria, and seller reviews before paying.</p>
+</section>
+</main>
+
+<footer>
+<p><a href="/">Home</a> | <a href="about.html">About</a> | <a href="contact.html">Contact</a> | <a href="privacy-policy.html">Privacy</a> | <a href="disclaimer.html">Disclaimer</a></p>
+<p class="small">Affiliate disclosure: links on this page are sponsored.</p>
+</footer>
+
+<script>
+// CHANGE ONLY THIS LINE to your Cloudflare worker link
+const WORKER_URL = "https://halal-shopping.YOURNAME.workers.dev";
+
+function go(q){
+  window.location.href = WORKER_URL + "/?q=" + encodeURIComponent(q);
+}
+document.getElementById("searchForm").addEventListener("submit", function(e){
+  e.preventDefault();
+  go(document.getElementById("q").value);
+});
+document.querySelectorAll("[data-q]").forEach(function(a){
+  a.addEventListener("click", function(e){
+    e.preventDefault();
+    go(a.getAttribute("data-q"));
+  });
+});
+</script>
+</body>
+</html>
