@@ -1,0 +1,13 @@
+# Halal Income Nigeria
+
+Simple buying guides and product data for Nigeria by Yusuf.
+
+## Product Dataset API
+- Products JSON: https://halal-income.com.ng/data/products.json
+- Shop page: https://halal-income.com.ng/shop
+
+## Buying Guides
+- Power Bank Guide: https://halal-income.com.ng/power-bank-guide.html
+- Earbuds Guide: https://halal-income.com.ng/earbuds-under-50.html
+- Budget Phone Guide: https://halal-income.com.ng/budget-phone-nigeria.html
+- Rechargeable Fan Guide: https://halal-income.com.ng/rechargeable-fan-guide-nigeria.html
