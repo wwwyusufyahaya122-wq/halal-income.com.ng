@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Oraimo Power Bank 20000mAh",
+    "category": "power-bank",
+    "price_ngn": 18500,
+    "store": "Jumia",
+    "link": "https://www.jumia.com.ng/",
+    "image": "",
+    "updated": "2026-12-26"
+  },
+  {
+    "id": 2,
+    "name": "Rechargeable Fan",
+    "category": "fan",
+    "price_ngn": 25000,
+    "store": "Konga",
+    "link": "https://www.konga.com/",
+    "image": "",
+    "updated": "2026-12-26"
+  },
+  {
+    "id": 3,
+    "name": "Wireless Earbuds",
+    "category": "earbuds",
+    "price_ngn": 12000,
+    "store": "Jumia",
+    "link": "https://www.jumia.com.ng/",
+    "image": "",
+    "updated": "2026-12-26"
+  }
+]
