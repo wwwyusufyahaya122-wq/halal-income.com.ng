@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop - Halal Income</title>
+</head>
+<body>
+<h1>Shop</h1>
+<div id="products">Loading...</div>
+
+<script>
+fetch('/data/products.json')
+.then(r => r.json())
+.then(data => {
+  document.getElementById('products').innerHTML =
+  data.map(p => `
+    <div style="border:1px solid #ddd;padding:15px;margin:10px 0">
+      <h3>${p.name}</h3>
+      <p>₦${p.price_ngn.toLocaleString()} - ${p.store}</p>
+      <a href="${p.link}" target="_blank" rel="nofollow sponsored">Buy Now</a>
+    </div>
+  `).join('');
+});
+</script>
+</body>
+</html>
