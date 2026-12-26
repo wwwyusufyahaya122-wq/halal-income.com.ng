@@ -1,27 +1,60 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shop - Halal Income</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/74af2bd491f3ee5bb0f1ea2a3974c871/script.js"></script>
+<meta name="google-adsense-account" content="ca-pub-8808956216191989">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8808956216191989" crossorigin="anonymous"></script>
+<title>Shop | Halal Income Nigeria</title>
+<link rel="canonical" href="https://halal-income.com.ng/shop">
+<meta name="description" content="Products checked by Yusuf in Nigeria. Power banks, rechargeable fans and earbuds with price on Jumia. Read guide before you buy.">
+<meta name="robots" content="index, follow">
+<style>
+:root{--ink:#1d2a22;--green:#0a7a3a;--deep:#02180c;--gold:#d4af37;--paper:#f6faf6;--line:#d9e6dc}
+*{box-sizing:border-box}
+body{font-family:'Segoe UI',Arial,sans-serif;margin:0;color:var(--ink);line-height:1.7;background:var(--paper)}
+a{color:var(--green)}
+header{background:linear-gradient(135deg,#02180c,#0a4a22 45%,#0a7a3a);color:#fff;text-align:center;padding:34px 20px 26px;border-bottom:4px solid var(--gold)}
+.logo{font-size:28px;font-weight:800;color:#ffd700}
+nav{background:#0a4a22;position:sticky;top:0;text-align:center;overflow-x:auto;white-space:nowrap}
+nav a{color:#fff;text-decoration:none;padding:14px 12px;display:inline-block;font-weight:600;font-size:15px}
+main{max-width:920px;margin:0 auto;padding:24px 16px 40px}
+section{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px;margin-top:20px}
+h1{font-size:28px;margin:0 0 10px}
+h3{margin:0 0 6px;font-size:19px}
+.post{border-bottom:1px solid var(--line);padding:18px 0}
+.post:last-child{border-bottom:0}
+.price{font-size:18px}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;padding:10px 18px;border-radius:8px;font-weight:700;margin-top:6px}
+.tip{background:#eaf7ef;border-left:5px solid #0c9e4a;padding:14px 16px;border-radius:8px;margin:16px 0}
+footer{background:var(--deep);color:#fff;text-align:center;padding:30px 20px}
+footer a{color:#ffd700;margin:0 6px;text-decoration:none;font-weight:600}
+@media(max-width:768px){h1{font-size:24px}section{padding:18px}.logo{font-size:24px}}
+</style>
 </head>
 <body>
-<h1>Shop</h1>
-<div id="products">Loading...</div>
-
+<header><div class="logo">HALAL INCOME NIGERIA</div><p>Simple buying guides to help you avoid wasting money online.</p></header>
+<nav><a href="/">Home</a><a href="/#guides">Buying Guides</a><a href="/shop">Shop</a><a href="about.html">About Yusuf</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy</a><a href="disclaimer.html">Disclaimer</a><a href="terms.html">Terms</a></nav>
+<main>
+<section>
+<h1>Shop: Products I Checked</h1>
+<p>By Yusuf, Nigeria. I do not sell or collect payment. You buy and pay on Jumia. Price can change, check delivery fee before you pay.</p>
+<div class="tip"><b>Read first:</b> <a href="power-bank-guide.html">Power Bank Guide</a> | <a href="rechargeable-fan-guide-nigeria.html">Fan Guide</a> | <a href="earbuds-under-50.html">Earbuds Guide</a></div>
+<div id="products">Loading products...</div>
+</section>
+</main>
+<footer><p>© Halal Income Nigeria, Yusuf</p><p><a href="/">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy Policy</a><a href="disclaimer.html">Disclaimer</a></p><p>Affiliate disclosure: links may earn commission at no extra cost to you.</p></footer>
 <script>
-fetch('/data/products.json')
-.then(r => r.json())
-.then(data => {
-  document.getElementById('products').innerHTML =
-  data.map(p => `
-    <div style="border:1px solid #ddd;padding:15px;margin:10px 0">
-      <h3>${p.name}</h3>
-      <p>₦${p.price_ngn.toLocaleString()} - ${p.store}</p>
-      <a href="${p.link}" target="_blank" rel="nofollow sponsored">Buy Now</a>
-    </div>
-  `).join('');
-});
+fetch('/products.json').then(r=>r.json()).then(data=>{
+document.getElementById('products').innerHTML=data.map(p=>`
+<div class="post">
+<h3>${p.name}</h3>
+<p class="price"><b>₦${Number(p.price_ngn).toLocaleString('en-NG')}</b> on ${p.store}</p>
+<p>Updated: ${p.updated}</p>
+<a class="btn" href="${p.link}" rel="nofollow sponsored noopener" target="_blank">Check price on ${p.store}</a>
+</div>`).join('');
+}).catch(()=>{document.getElementById('products').innerHTML='<p>Products loading failed. Refresh page.</p>'});
 </script>
 </body>
 </html>
