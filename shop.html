@@ -46,7 +46,12 @@ footer a{color:#ffd700;margin:0 6px;text-decoration:none;font-weight:600}
 </main>
 <footer><p>© Halal Income Nigeria, Yusuf</p><p><a href="/">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy-policy.html">Privacy Policy</a><a href="disclaimer.html">Disclaimer</a></p><p>Affiliate disclosure: links may earn commission at no extra cost to you.</p></footer>
 <script>
-fetch('/products.json').then(r=>r.json()).then(data=>{
+const fallback=[
+{name:"VoLtra 20000mAh Portable Power Bank",price_ngn:7820,store:"Jumia",link:"https://www.jumia.com.ng/voltra-20000mah-portable-power-bank-with-dual-usb-output-fast-charging-for-mobile-phone-419057176.html",updated:"2026-12-26"},
+{name:"General 12 Inch AC/DC Solar Charging Fan",price_ngn:30702,store:"Jumia",link:"https://www.jumia.com.ng/general-12-inch-acdc-solar-charging-fan-4-in-1-function-with-solar-panel-2-led-bulbs-and-usb-port-420175524.html",updated:"2026-12-26"},
+{name:"Oraimo SpaceBuds N True Wireless Earbuds ANC",price_ngn:24800,store:"Jumia",link:"https://www.jumia.com.ng/oraimo-spacebuds-n-true-wireless-bluetooth-earbuds-spatial-audio-anc-black-418551059.html",updated:"2026-12-26"}
+];
+function show(data){
 document.getElementById('products').innerHTML=data.map(p=>`
 <div class="post">
 <h3>${p.name}</h3>
@@ -54,7 +59,9 @@ document.getElementById('products').innerHTML=data.map(p=>`
 <p>Updated: ${p.updated}</p>
 <a class="btn" href="${p.link}" rel="nofollow sponsored noopener" target="_blank">Check price on ${p.store}</a>
 </div>`).join('');
-}).catch(()=>{document.getElementById('products').innerHTML='<p>Products loading failed. Refresh page.</p>'});
+}
+show(fallback);
+fetch('/data/products.json?v='+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(show).catch(()=>{});
 </script>
 </body>
 </html>
