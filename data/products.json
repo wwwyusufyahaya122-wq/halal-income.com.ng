@@ -11,21 +11,21 @@
   },
   {
     "id": 2,
-    "name": "Rechargeable Fan",
+    "name": "General 12 Inch AC/DC Solar Charging Fan",
     "category": "fan",
-    "price_ngn": 25000,
-    "store": "Konga",
-    "link": "https://www.konga.com/",
+    "price_ngn": 30702,
+    "store": "Jumia",
+    "link": "https://www.jumia.com.ng/general-12-inch-acdc-solar-charging-fan-4-in-1-function-with-solar-panel-2-led-bulbs-and-usb-port-420175524.html",
     "image": "",
     "updated": "2026-12-26"
   },
   {
     "id": 3,
-    "name": "Wireless Earbuds",
+    "name": "Oraimo SpaceBuds N True Wireless Earbuds ANC",
     "category": "earbuds",
-    "price_ngn": 12000,
+    "price_ngn": 24800,
     "store": "Jumia",
-    "link": "https://www.jumia.com.ng/",
+    "link": "https://www.jumia.com.ng/oraimo-spacebuds-n-true-wireless-bluetooth-earbuds-spatial-audio-anc-black-418551059.html",
     "image": "",
     "updated": "2026-12-26"
   }
